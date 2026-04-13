@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Jupyter (just in case)
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Model files (optional - keep or remove depending on size)
+models/*.pkl
+
+# Data files (IMPORTANT for GitHub cleanliness)
+data/*.csv
+
+# Output files
+outputs/
+images/
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+*.temp
+
+# Pytest
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
